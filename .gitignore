@@ -1,0 +1,3 @@
+env/         # Pour ignorer votre environnement virtuel
+__pycache__/ # Pour ignorer les fichiers compilés de Python
+*.pyc        # Pour ignorer les autres fichiers compilés de Python
